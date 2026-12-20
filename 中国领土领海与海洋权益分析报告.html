@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中国领土领海构成、占比与海洋权益争端分析报告（2026）</title>
+<style>
+:root{
+  --ink:#12212f; --ink2:#3b5165; --muted:#6b7f92; --line:#dde6ee;
+  --bg:#f4f7fa; --card:#ffffff; --navy:#0d3b66; --navy2:#14578f;
+  --sea:#0e7c9b; --sea-light:#e6f3f7; --red:#c0392b; --red-light:#fbeceb;
+  --amber:#b8791b; --amber-light:#fdf4e3; --green:#1b7a5a; --green-light:#e8f5ef;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;line-height:1.78;font-size:15px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 26px 80px}
+header{background:linear-gradient(135deg,#0a2d4d 0%,#0d3b66 45%,#0e7c9b 100%);color:#fff;padding:52px 0 44px;margin-bottom:30px}
+header .wrap{padding-bottom:0}
+.kicker{font-size:12px;letter-spacing:.22em;opacity:.75;margin-bottom:14px}
+h1{font-size:32px;line-height:1.4;margin:0 0 14px;font-weight:700;letter-spacing:.01em}
+.sub{font-size:15px;opacity:.9;margin:0}
+.meta{margin-top:22px;font-size:12.5px;opacity:.8;border-top:1px solid rgba(255,255,255,.22);padding-top:14px}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 22px;margin-bottom:34px;display:flex;flex-wrap:wrap;gap:8px 22px;font-size:13.5px}
+.toc a{color:var(--navy2);text-decoration:none}
+.toc a:hover{text-decoration:underline}
+section{margin:0 0 46px;scroll-margin-top:20px}
+h2{font-size:23px;margin:0 0 8px;padding-left:13px;border-left:5px solid var(--sea);line-height:1.4}
+h3{font-size:17px;margin:28px 0 10px;color:var(--navy)}
+h4{font-size:15px;margin:18px 0 8px;color:var(--navy2)}
+p{margin:9px 0}
+.lead{color:var(--ink2);font-size:14.5px;margin-bottom:18px}
+.note{background:var(--sea-light);border-left:4px solid var(--sea);padding:12px 16px;border-radius:0 6px 6px 0;font-size:13.5px;color:var(--ink2);margin:14px 0}
+.warn{background:var(--amber-light);border-left:4px solid var(--amber);padding:12px 16px;border-radius:0 6px 6px 0;font-size:13.5px;color:#6b4c12;margin:14px 0}
+.stance{background:var(--red-light);border:1px solid #f0c9c5;border-left:5px solid var(--red);padding:16px 20px;border-radius:0 8px 8px 0;margin:16px 0;font-size:14px}
+.stance strong{color:var(--red)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 16px}
+.card .v{font-size:27px;font-weight:700;color:var(--navy);line-height:1.25;letter-spacing:-.01em}
+.card .v small{font-size:14px;font-weight:600;color:var(--ink2)}
+.card .l{font-size:12.5px;color:var(--muted);margin-top:6px}
+.card .d{font-size:12px;color:var(--sea);margin-top:8px;font-weight:600}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:13.5px;margin:14px 0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+th{background:#eaf1f7;color:var(--navy);text-align:left;padding:11px 12px;font-weight:600;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:10px 12px;border-bottom:1px solid #eef3f7;vertical-align:top}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#f8fbfd}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hl{background:#fff8e8!important}
+.tag{display:inline-block;font-size:11px;padding:1px 7px;border-radius:4px;background:var(--sea-light);color:var(--sea);margin-right:4px}
+.tag.r{background:var(--red-light);color:var(--red)}
+.tag.g{background:var(--green-light);color:var(--green)}
+.tag.a{background:var(--amber-light);color:var(--amber)}
+.bar-row{display:grid;grid-template-columns:130px 1fr 100px;align-items:center;gap:12px;margin:8px 0;font-size:13px}
+.bar-bg{background:#e9eff4;border-radius:4px;height:20px;overflow:hidden}
+.bar{height:100%;border-radius:4px;background:linear-gradient(90deg,#14578f,#0e9fbd);display:flex;align-items:center;justify-content:flex-end;padding-right:6px;color:#fff;font-size:11px;font-weight:600}
+.bar.c2{background:linear-gradient(90deg,#b8791b,#e0a94a)}
+.bar.c3{background:linear-gradient(90deg,#c0392b,#e0705f)}
+.bar-val{text-align:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+.chart{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin:16px 0}
+.chart .t{font-size:14px;font-weight:700;color:var(--navy);margin-bottom:4px}
+.chart .s{font-size:12px;color:var(--muted);margin-bottom:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.box h4{margin-top:0}
+ul,ol{padding-left:22px;margin:9px 0}
+li{margin:5px 0}
+.cause{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0;margin:14px 0;overflow:hidden}
+.cause-item{display:grid;grid-template-columns:52px 1fr;border-bottom:1px solid #eef3f7}
+.cause-item:last-child{border-bottom:none}
+.cause-n{background:#eaf1f7;color:var(--navy);font-weight:700;font-size:17px;display:flex;align-items:center;justify-content:center}
+.cause-b{padding:14px 18px}
+.cause-b .h{font-weight:700;color:var(--navy);font-size:14.5px;margin-bottom:4px}
+.cause-b .c{font-size:13.5px;color:var(--ink2)}
+.src{font-size:12px;color:var(--muted);margin-top:6px}
+.ref{font-size:12.5px;color:var(--ink2)}
+.ref li{margin:6px 0}
+footer{border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:12.5px}
+@media(max-width:800px){.cards{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}.bar-row{grid-template-columns:100px 1fr 82px}h1{font-size:25px}.wrap{padding:0 16px 60px}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+  <div class="kicker">TERRITORY · MARITIME RIGHTS · GLOBAL OCEAN GOVERNANCE</div>
+  <h1>中国领土领海构成、面积占比与海洋权益争端分析</h1>
+  <p class="sub">兼论钓鱼岛、南海诸岛，以及全球最新数据、前沿研究与国内外差距</p>
+  <div class="meta">数据截至 2026 年 12 月 · 依据中国政府官方口径与联合国、VLIZ、ISA、ICJ 等公开资料 · 单位统一为平方公里（km²）</div>
+</div>
+</header>
+
+<div class="wrap">
+
+<div class="toc">
+  <a href="#s1">一、领土与海域构成</a>
+  <a href="#s2">二、面积与占比测算</a>
+  <a href="#s3">三、钓鱼岛与南海诸岛</a>
+  <a href="#s4">四、争端成因分析（重点）</a>
+  <a href="#s5">五、全球最新数据</a>
+  <a href="#s6">六、全球前沿研究</a>
+  <a href="#s7">七、与国外的差距</a>
+  <a href="#s8">八、结论与资料来源</a>
+</div>
+
+<div class="stance">
+<strong>立场与口径说明：</strong>本报告依据中华人民共和国政府的官方立场撰写。中国对南海诸岛（东沙、西沙、中沙、南沙群岛）拥有主权，中国南海诸岛拥有内水、领海、毗连区、专属经济区和大陆架，中国在南海拥有历史性权利；钓鱼岛及其附属岛屿是中国固有领土、中国对其拥有无可争辩的主权；台湾、香港、澳门是中国不可分割的一部分。中国不接受、不承认所谓"南海仲裁案"及其非法"裁决"，反对且不接受任何基于该"裁决"的主张和行动。文中所述"争议""重叠主张"均指部分国家提出的、不符合历史事实与国际法的主张及侵权挑衅行为，不构成对中国主权的任何否定。
+</div>
+
+<!-- ============ 1 ============ -->
+<section id="s1">
+<h2>一、中国领土领海有哪些：法律分层与空间构成</h2>
+<p class="lead">"领土"与"管辖海域"是两个不同法律概念。前者是国家主权完全覆盖的部分，后者包含主权权利与管辖权的海域，不能混为一谈。这是理解所有面积数字与"占比"问题的前提。</p>
+
+<div class="cards">
+  <div class="card"><div class="v">960<small> 万 km²</small></div><div class="l">陆地领土面积</div><div class="d">约占全球陆地 1/15，世界第三</div></div>
+  <div class="card"><div class="v">473<small> 万 km²</small></div><div class="l">濒临海域总面积</div><div class="d">渤海、黄海、东海、南海及台湾以东太平洋部分</div></div>
+  <div class="card"><div class="v">300<small> 万 km²</small></div><div class="l">主张管辖海域面积</div><div class="d">依 UNCLOS 有关规定和我国主张</div></div>
+  <div class="card"><div class="v">38<small> 万 km²</small></div><div class="l">内水和领海（主权海域）</div><div class="d">与陆地领土具同等法律地位</div></div>
+</div>
+
+<h3>1.1 按法律地位分层</h3>
+<table>
+<thead><tr><th>层级</th><th>范围</th><th>法律地位</th><th>中国法律依据</th></tr></thead>
+<tbody>
+<tr><td><span class="tag r">领土</span>领陆</td><td>中国大陆、沿海岛屿及台湾岛、海南岛等全部岛屿，约 960 万 km²</td><td>完全主权</td><td>宪法及《领海及毗连区法》</td></tr>
+<tr class="hl"><td><span class="tag r">领土</span>内水 / 内海</td><td>领海基线向陆一侧水域；渤海、琼州海峡为内海</td><td>完全主权，外国船舶未经许可不得驶入</td><td>1958 年领海声明、1992 年《领海及毗连区法》</td></tr>
+<tr class="hl"><td><span class="tag r">领土</span>领海</td><td>基线外 12 海里；内水+领海合计 38 万 km²</td><td>完全主权（受无害通过制度限制）</td><td>1958 年声明 12 海里；1992 年立法</td></tr>
+<tr><td><span class="tag a">管辖</span>毗连区</td><td>领海外 12 海里（基线起 24 海里内）</td><td>海关、财政、移民、卫生等管制权</td><td>1992 年《领海及毗连区法》</td></tr>
+<tr><td><span class="tag a">管辖</span>专属经济区</td><td>基线起不超过 200 海里</td><td>自然资源主权权利 + 人工岛屿、海洋科研、环境保护管辖权；他国保留航行飞越自由</td><td>1998 年《专属经济区和大陆架法》</td></tr>
+<tr><td><span class="tag a">管辖</span>大陆架</td><td>陆地领土全部自然延伸至大陆边外缘，不足 200 海里则扩至 200 海里</td><td>海床底土资源主权权利（固有、不需宣告）</td><td>1998 年《专属经济区和大陆架法》</td></tr>
+<tr><td><span class="tag g">域外权益</span>国际海底区域</td><td>中国大洋协会获 7.5 万 km² 多金属结核专属勘探区等</td><td>"人类共同继承财产"，非领土、非管辖海域</td><td>UNCLOS 第十一部分、ISA 勘探合同</td></tr>
+</tbody>
+</table>
+<div class="note"><strong>关键区分：</strong>《全国国土规划纲要（2016—2030年）》表述为"我国的国土包括陆地国土和海洋国土，其中陆地国土面积 960 万平方公里，根据《联合国海洋法公约》有关规定和我国主张，管辖海域面积约 300 万平方公里"。"海洋国土"是国内文献对国家管辖海域的形象总称，其中只有<strong>内水和领海（38 万 km²）属于严格意义上的国家领土</strong>，毗连区、专属经济区、大陆架只有主权权利和特定管辖权。1958 年领海声明明确 12 海里规定适用于中国一切领土，"包括中国大陆及其沿海岛屿，和同大陆及其沿海岛屿隔有公海的台湾及其周围各岛、澎湖列岛、东沙群岛、西沙群岛、中沙群岛、南沙群岛以及其他属于中国的岛屿"。</div>
+
+<h3>1.2 按行政区与地理单元</h3>
+<p>34 个省级行政区（23 省、5 自治区、4 直辖市、2 特别行政区）；陆地边界约 2.2 万 km，大陆海岸线约 1.8 万 km，海域分布大小岛屿 7600 个，最大为台湾岛（35,759 km²）。四至：最北黑龙江漠河附近黑龙江主航道中心线，最南南沙群岛曾母暗沙，最东黑龙江与乌苏里江主航道汇合处抚远三角洲，最西新疆乌恰县以西帕米尔高原；南北跨度约 5500 km，东西最大距离约 5200 km。</p>
+<p>南海诸岛按 1983 年中国地名委员会授权公布的《我国南海诸岛部分标准地名》，共定名 <strong>287 座</strong>地理实体：群岛 16、岛屿 35、沙洲 13、暗礁 113、暗沙 60、暗滩 31、石（岩）6、水道（门）13。</p>
+</section>
+
+<!-- ============ 2 ============ -->
+<section id="s2">
+<h2>二、面积多少、占总的百分之多少</h2>
+<p class="lead">"占总的百分之多少"必须先明确分母。下表给出四种常用分母下的完整测算，避免把不同口径的数字直接相比。</p>
+
+<h3>2.1 四大海域面积及占比（分母＝濒临海域约 473 万 km²）</h3>
+<div class="chart">
+<div class="t">中国近海四大海域面积构成</div>
+<div class="s">数据源：自然资源部《国家领土与版图》；四海域合计 472.7 万 km²，与中国政府网"海域总面积约 473 万平方千米"一致</div>
+<div class="bar-row"><span>南海</span><div class="bar-bg"><div class="bar" style="width:100%">74.0%</div></div><span class="bar-val">350 万 km²</span></div>
+<div class="bar-row"><span>东海</span><div class="bar-bg"><div class="bar" style="width:22.0%">16.3%</div></div><span class="bar-val">77 万 km²</span></div>
+<div class="bar-row"><span>黄海</span><div class="bar-bg"><div class="bar c2" style="width:10.9%">8.0%</div></div><span class="bar-val">38 万 km²</span></div>
+<div class="bar-row"><span>渤海（内海）</span><div class="bar-bg"><div class="bar c2" style="width:2.2%"></div></div><span class="bar-val">7.7 万 km²</span></div>
+</div>
+<table>
+<thead><tr><th>海域</th><th class="num">面积（万 km²）</th><th class="num">占濒临海域</th><th class="num">平均水深</th><th>备注</th></tr></thead>
+<tbody>
+<tr><td>渤海</td><td class="num">7.7</td><td class="num">1.6%</td><td class="num">约 18 m</td><td>中国内海，半封闭大陆架浅海</td></tr>
+<tr><td>黄海</td><td class="num">38</td><td class="num">8.0%</td><td class="num">约 44 m</td><td>中国大陆与朝鲜半岛之间的半封闭浅海</td></tr>
+<tr><td>东海</td><td class="num">77</td><td class="num">16.3%</td><td class="num">约 370 m</td><td>钓鱼岛及其附属岛屿位于此海域</td></tr>
+<tr class="hl"><td>南海</td><td class="num">350</td><td class="num"><strong>74.0%</strong></td><td class="num">约 1212 m</td><td>最深 5559 m；南海诸岛四大群岛所在</td></tr>
+<tr><td><strong>合计</strong></td><td class="num"><strong>472.7（约 473）</strong></td><td class="num">100%</td><td class="num">—</td><td>另含台湾岛以东太平洋的一部分</td></tr>
+</tbody>
+</table>
+
+<h3>2.2 多口径占比总表</h3>
+<table>
+<thead><tr><th>指标</th><th class="num">数值</th><th>分母</th><th class="num">占比</th><th>含义与出处</th></tr></thead>
+<tbody>
+<tr><td>陆地领土</td><td class="num">960 万</td><td>全球陆地约 1.49 亿 km²</td><td class="num">约 6.4%（官方表述 1/15 ≈ 6.7%）</td><td>世界第三，仅次于俄罗斯、加拿大</td></tr>
+<tr><td>濒临海域总面积</td><td class="num">473 万</td><td>全球海洋约 3.61 亿 km²</td><td class="num">约 1.31%</td><td>地理概念，非法律管辖范围</td></tr>
+<tr class="hl"><td>主张管辖海域</td><td class="num">300 万</td><td>陆地领土 960 万</td><td class="num"><strong>31.25%</strong></td><td>自然资源部："接近陆地领土面积的三分之一"</td></tr>
+<tr><td>主张管辖海域</td><td class="num">300 万</td><td>濒临海域 473 万</td><td class="num">约 63.4%</td><td>其余为需划界或他国管辖/公海性质的水域</td></tr>
+<tr><td>主张管辖海域</td><td class="num">300 万</td><td>全球海洋约 3.61 亿</td><td class="num">约 0.83%</td><td>占全球国家管辖范围以内海域的比重明显偏低</td></tr>
+<tr class="hl"><td>内水和领海（具领土地位）</td><td class="num">38 万</td><td>主张管辖海域 300 万</td><td class="num"><strong>约 12.7%</strong></td><td>国务院《国家海洋事业发展规划纲要》批复、自然资源部</td></tr>
+<tr><td>内水和领海</td><td class="num">38 万</td><td>陆地领土 960 万</td><td class="num">约 4.0%</td><td>完全主权意义上的"海洋领土"</td></tr>
+<tr><td>陆地国土</td><td class="num">960 万</td><td>"陆海统筹大国土" 1260 万</td><td class="num">约 76.2%</td><td>陆海合计口径，见《全国国土规划纲要》</td></tr>
+<tr><td>海洋国土（管辖海域）</td><td class="num">300 万</td><td>"陆海统筹大国土" 1260 万</td><td class="num">约 23.8%</td><td>与陆地国土统筹规划，但法律地位不同</td></tr>
+<tr><td>国际海底专属勘探区</td><td class="num">7.5 万</td><td>—</td><td class="num">—</td><td>不计入国土/管辖海域，属人类共同继承财产制度下的合同权益</td></tr>
+</tbody>
+</table>
+<div class="warn"><strong>常见误用提醒：</strong>①"中国海洋国土 300 万 km²"与"中国领海 38 万 km²"并不矛盾，前者是管辖海域总称，后者是完全主权海域；②"473 万 km²"是地理上的濒临海域面积，不等于中国主张管辖范围；③把 960 万与 300 万直接相加得 1260 万 km² 时，须注明这是"陆海统筹大国土"的规划口径，而非国际法意义上的领土总面积。</div>
+
+<h3>2.3 资源与空间本底（说明海域的战略价值）</h3>
+<p>大陆岸线 1.8 万 km（居世界第四），岛屿岸线约 1.4 万 km，大陆架面积居世界第五；面积 500 m² 以上岛屿 6500 多个（自然资源部另一处口径 7372 个）。管辖海域内：油气沉积盆地约 70 万 km²，石油资源量估计约 240 亿吨、天然气约 14 万亿 m³，另有大量天然气水合物；海洋渔场 280 万 km²，20 m 以内浅海 2.4 亿亩，海水可养殖面积 260 万公顷。2025 年全国海洋生产总值 <strong>110,180 亿元</strong>，同比增长 5.5%，占 GDP 7.9%（三产结构 4.5 : 37.2 : 58.3）；海洋原油、天然气产量分别增长 3.4%、17.0%，新承接海船订单等国际市场份额连续 16 年居全球第一。</p>
+</section>
+
+<!-- ============ 3 ============ -->
+<section id="s3">
+<h2>三、钓鱼岛、南海诸岛有哪些</h2>
+
+<h3>3.1 钓鱼岛及其附属岛屿（东海）</h3>
+<div class="grid2">
+<div class="box">
+<h4>地理与构成</h4>
+<ul>
+<li>位于北纬 25°40′～26°00′、东经 123°20′～124°40′；距温州市约 356 km、福州市约 385 km、台湾省基隆市约 190 km。</li>
+<li>台湾岛的附属岛屿；由钓鱼岛、黄尾屿、赤尾屿、南小岛、北小岛、南屿、北屿、飞屿等岛礁组成，<strong>陆地总面积约 5.69 km²</strong>；2012 年 3 月已公布 71 个岛屿标准名称。</li>
+<li>主岛钓鱼岛最大；黄尾屿约 0.91 km² 为第二大岛；赤尾屿约 0.065 km²，处最东端；钓鱼岛、赤尾屿是中国最东的岛屿。</li>
+</ul>
+</div>
+<div class="box">
+<h4>法律与维权实践</h4>
+<ul>
+<li>2012 年 3 月 3 日公布标准名称；<strong>2012 年 9 月 10 日中国政府发表声明宣布领海基线</strong>；9 月 13 日向联合国秘书长交存基点基线坐标表和海图。依《领海及毗连区法》，基线外 12 海里为中国领海。</li>
+<li>1992 年《领海及毗连区法》以立法形式重申钓鱼岛为中国领土；2008 年 5 月就日方向联合国交存含钓鱼岛"领海"海图提交反对照会。</li>
+<li>中国海警在钓鱼岛领海常态化维权巡航（2026 年 4 月、10 月、11 月、12 月等多次公开通报）。</li>
+</ul>
+</div>
+</div>
+<div class="stance"><strong>主权依据：</strong>在日本人所谓"发现"之前，中国已对钓鱼岛及其附属岛屿实施长达数百年的管辖。日本 1895 年利用甲午战争以秘密方式将其"编入"版图并依所谓"先占"主张"无主地"，严重违背国际法领土取得规则，是侵占中国领土的非法行为，不具国际法效力；钓鱼岛作为台湾岛附属岛屿随 1895 年不平等《马关条约》被割让，二战后依《开罗宣言》《波茨坦公告》《日本投降书》回归中国。1952 年后美国擅自扩大"托管"范围、1972 年将"施政权""归还"日本，属私相授受中国领土，不具有任何法律效力，中国坚决反对。日本 2012 年所谓"购岛""国有化"非法、无效。</div>
+
+<h3>3.2 南海诸岛四大群岛</h3>
+<table>
+<thead><tr><th>群岛</th><th>范围与构成</th><th class="num">海域面积</th><th>陆地/关键岛礁</th><th>行政归属</th></tr></thead>
+<tbody>
+<tr><td>东沙群岛</td><td>四大群岛中最北、最靠近大陆；由东沙岛、东沙礁及南卫滩、北卫滩组成；北纬 20°42′、东经 116°43′附近</td><td class="num">—</td><td>东沙岛约 1.8 km²，平均海拔约 6 m；礁盘呈新月形</td><td>广东省</td></tr>
+<tr><td>西沙群岛</td><td>海南岛东南，以永兴岛为中心；宣德群岛（东七）、永乐群岛（西八）；1983 年公布 52 个名称、近 50 个岛礁滩沙</td><td class="num">50 多万 km²</td><td>22 个岛屿、7 个沙洲，陆地总面积约 10 km²（四大群岛中最大）；永兴岛约 1.85～2.1 km²，三沙市驻地；石岛海拔 13 m 为最高</td><td>海南省三沙市</td></tr>
+<tr class="hl"><td>中沙群岛</td><td>西沙以东；除黄岩岛外由中沙环礁上 20～30 余座暗沙、暗滩组成</td><td class="num">60 多万 km²</td><td>黄岩岛是唯一露出水面的岛礁、最东端；礁盘链条长约 55 km、总面积约 150 km²</td><td>海南省三沙市</td></tr>
+<tr class="hl"><td>南沙群岛</td><td>位置最南、岛礁最多、分布最广；南北 900 多 km、东西 700 多 km；200 多座岛、洲、礁、沙、滩</td><td class="num">约 82 万 km²</td><td>露出水面的岛屿和沙洲约 20 座，陆地面积仅约 2 km²；太平岛最大（约 0.43 km²）；曾母暗沙为中国领土最南端</td><td>海南省三沙市</td></tr>
+</tbody>
+</table>
+<p>南沙水域面积约占中国南海传统海域面积的 2/5；四大群岛共 200 多个岛、礁、沙、滩，北起北卫滩、西起万安滩、南至曾母暗沙、东至黄岩岛。</p>
+
+<h3>3.3 近年关键法律行动</h3>
+<ul>
+<li><strong>2024 年 7 月</strong>：中国政府发布《南海诸岛主权归属白皮书》，引用 200 余处历史地名与 300 余幅古地图佐证主权。</li>
+<li><strong>2024 年 11 月 10 日</strong>：《中华人民共和国政府关于黄岩岛领海基线的声明》，依 1992 年《领海及毗连区法》公布 16 个基点的直线基线（黄岩岛 1～15 及闭合点），进一步明确海洋权益主张。</li>
+<li><strong>2006 年</strong>：中国依《联合国海洋法公约》第 298 条作出排除性声明，将海洋划界等争议排除出强制争端解决程序。</li>
+<li><strong>2026 年 7 月 12 日</strong>：外交部就有关国家炒作"南海仲裁案裁决"出台十年发表声明，重申中国对南海诸岛拥有主权、中国南海诸岛拥有内水/领海/毗连区/专属经济区/大陆架、中国在南海拥有历史性权利；指出所谓"裁决"是"一张非法无效没有拘束力的废纸"，中国不接受、不承认。</li>
+<li><strong>2026 年</strong>：中国与东盟"南海行为准则"磋商进入攻坚期，截至 11 月约 <strong>80% 段落达成临时共识</strong>；全年举行两轮高官会、九轮磋商，剩余工作交由 2027 年东盟轮值主席国新加坡。</li>
+</ul>
+</section>
+
+<!-- ============ 4 ============ -->
+<section id="s4">
+<h2>四、重点分析：为什么这些地区成为争端地区</h2>
+<p class="lead">从中国官方立场与公开研究看，东海、南海争端的实质是<strong>部分国家非法侵占中国岛礁引发的领土问题</strong>，叠加专属经济区与大陆架制度建立后产生的海洋划界分歧；其持续升温则由资源、航道、法律解释分歧与域外力量介入共同驱动。可归纳为六层成因。</p>
+
+<div class="cause">
+<div class="cause-item"><div class="cause-n">01</div><div class="cause-b"><div class="h">历史遗留与战后安排被单方面颠覆（根源层）</div><div class="c">钓鱼岛：日本 1895 年趁甲午战争秘密"编入"、以"无主地先占"为名侵占，《马关条约》割让；二战后依《开罗宣言》《波茨坦公告》应回归中国，但 1952 年后美国擅自扩大托管范围、1972 年将"施政权"私相授受日本，埋下争端种子。南海：中国自公元前 2 世纪西汉起在南海航行并发现、命名、开发、持续和平有效管辖南海诸岛（《更路簿》、明清行政设治、水师巡视、天文测量等），二战后依国际法文件恢复行使主权并获国际社会广泛认可；菲律宾陆地边界由《美西和平条约》等殖民时期条约确立，黄岩岛和南沙群岛均在其领土范围之外，其自上世纪 70 年代起非法侵占南沙部分岛礁并扩张领土边界主张，缺乏史实与法理依据。<div class="src">依据：外交部 2026-07-12 声明；《求是》2026-07；钓鱼岛网站基本立场；中国南海研究院相关报告</div></div></div></div>
+
+<div class="cause-item"><div class="cause-n">02</div><div class="cause-b"><div class="h">资源价值在 1970 年代后被重新定价（经济层）</div><div class="c">深海油气勘探技术进步与石油危机，使原本"低价值"的珊瑚岛礁变为可主张 200 海里 EEZ/大陆架的战略资产。中国管辖海域油气沉积盆地约 70 万 km²、石油资源量约 240 亿吨、天然气约 14 万亿 m³，另有可燃冰；海洋渔场 280 万 km²；南海周边国家在争议海域的油气开发与渔业资源争夺，直接驱动单方面行动。渔业资源衰减、渔民生计与海上执法摩擦互为因果。</div></div></div>
+
+<div class="cause-item"><div class="cause-n">03</div><div class="cause-b"><div class="h">全球最关键海上通道的地缘价值（战略层）</div><div class="c">《南海航运安全与发展报告（2025 年）》（大连海事大学）显示：南海水域汇集 29 个主要港口、14 条海上航路，承载全球 <strong>40% 船舶挂靠量、30% 集装箱运输量</strong>；经南海运输的原油、液化天然气、大豆分别占全球海运总量的 <strong>40%、34%、21%</strong>；2023 年中日韩近 76% 的原油进口经此运输；港口船舶密度约为加勒比海的 7.5 倍、波罗的海 3 倍、地中海 1.5 倍，辐射 67 个国家和地区。东海—台海—南海战略联动、第一岛链军事部署，使海域问题超出纯粹的领土与划界范畴。<div class="src">注：官方反复强调南海航行和飞越自由从来不存在问题；南海是世界上最安全的海上通道之一</div></div></div></div>
+
+<div class="cause-item"><div class="cause-n">04</div><div class="cause-b"><div class="h">1982 年 UNCLOS 新制度制造"权利叠加"（法律层）</div><div class="c">EEZ 与大陆架制度确立后，200 海里资源管辖权与既有岛礁主权、历史性权利在同一空间重叠；相邻/相向国家间海域宽度不足 400 海里，划界需求激增而中国与多数邻国海上划界尚未完成。《公约》第 121 条"岛屿/岩礁"的区分直接决定能否生成 EEZ 与大陆架，各方解释分歧巨大；所谓"仲裁庭"将拥有完整自然生态与人类居住条件的太平岛错误判定为"岩礁"，被中方批评为"肆意造法"。中国坚持"陆地统治海洋"的国际法基本原则，领土主权问题不属于《公约》调整范围，海洋划界争议已依第 298 条排除出强制程序；坚持由直接有关当事国在尊重历史事实基础上根据国际法通过谈判协商解决。</div></div></div>
+
+<div class="cause-item"><div class="cause-n">05</div><div class="cause-b"><div class="h">域外力量介入与问题政治化、国际化（外部层）</div><div class="c">美国等域外国家持续在南海强化军力部署、部署进攻性武器、频繁抵近侦察与演习、擅闯中国领海领空及岛礁邻近海空域，并借所谓"航行自由行动"、同盟安排、联合声明与非法"裁决"炒作，将领土与划界问题推向地缘政治与安全对抗；部分当事国借国内立法、信息公开宣传与"倚外闹海"强化非法存在，并试图把争议塞入多边议程。官方判断：这种军事化、胁迫性行径才是当前南海局势面临的主要挑战。<div class="src">依据：外交部 2026-07-12 声明；驻加拿大大使 2026-08 署名文章；中国南海研究院、环球时报研讨会（2026-11）</div></div></div></div>
+
+<div class="cause-item"><div class="cause-n">06</div><div class="cause-b"><div class="h">地区规则供给仍在"最后 20%"（治理层）</div><div class="c">2002 年《南海各方行为宣言》不具法律约束力；"南海行为准则"自 2017 年框架、2018 年单一磋商文本、三读至今未落地，2026 年约 80% 段落达成临时共识，剩余核心难点为：<strong>法律约束力与争端解决机制、适用地理范围、域外国家是否遵循及是否开放签署、敏感条款界定（如域外军事活动）、与《宣言》关系、国际法依据是否仅强调 UNCLOS 而忽视《联合国宪章》及一般国际法中的领土主权原则</strong>。规则缺口使个别海上事件易被放大升级。</div></div></div>
+</div>
+
+<div class="chart">
+<div class="t">成因链条：从历史事实到现实摩擦</div>
+<div class="s">六层因素逐层叠加，形成"领土问题 → 划界分歧 → 资源与航道争夺 → 域外介入 → 规则缺口"的复合结构</div>
+<div class="bar-row"><span>历史/战后安排</span><div class="bar-bg"><div class="bar c3" style="width:100%;justify-content:flex-start;padding-left:8px">根源：非法侵占与私相授受</div></div><span class="bar-val">主权层</span></div>
+<div class="bar-row"><span>UNCLOS 新制度</span><div class="bar-bg"><div class="bar c3" style="width:82%;justify-content:flex-start;padding-left:8px">EEZ / 大陆架 / 第121条</div></div><span class="bar-val">法律层</span></div>
+<div class="bar-row"><span>油气与渔业</span><div class="bar-bg"><div class="bar c2" style="width:72%;justify-content:flex-start;padding-left:8px">240亿吨油当量级资源前景</div></div><span class="bar-val">经济层</span></div>
+<div class="bar-row"><span>航道与地缘</span><div class="bar-bg"><div class="bar c2" style="width:66%;justify-content:flex-start;padding-left:8px">全球 40% 船舶挂靠量</div></div><span class="bar-val">战略层</span></div>
+<div class="bar-row"><span>域外军事介入</span><div class="bar-bg"><div class="bar" style="width:58%;justify-content:flex-start;padding-left:8px">局势主要挑战</div></div><span class="bar-val">外部层</span></div>
+<div class="bar-row"><span>规则缺口</span><div class="bar-bg"><div class="bar" style="width:40%;justify-content:flex-start;padding-left:8px">COC 剩余 20%</div></div><span class="bar-val">治理层</span></div>
+</div>
+</section>
+
+<!-- ============ 5 ============ -->
+<section id="s5">
+<h2>五、全球最新数据（截至 2026 年 12 月）</h2>
+
+<h3>5.1 全球海洋空间格局</h3>
+<table>
+<thead><tr><th>指标</th><th class="num">最新值</th><th>来源/时点</th></tr></thead>
+<tbody>
+<tr><td>全球海洋面积</td><td class="num">约 3.61 亿 km²（占地表约 71%）</td><td>联合国/EMODnet 常用口径</td></tr>
+<tr><td>国家管辖范围以外区域（ABNJ/公海）</td><td class="num">约占全球海洋 61%～64%（约 2/3）；按体积计约 90%</td><td>绿色和平 2025-09；联合国新闻 2026-01；EMODnet</td></tr>
+<tr><td>公海已受保护比例</td><td class="num">不足 1%（BBNJ 生效前约 1.18%）</td><td>联合国新闻 2026-01；百度百科"公海保护区"</td></tr>
+<tr><td>全球鱼类种群不可持续捕捞比例</td><td class="num">超过 35%</td><td>联合国粮农组织，联合国新闻 2026-01</td></tr>
+<tr><td>"3030"目标</td><td class="num">2030 年有效保护至少 30% 全球海洋</td><td>《昆明—蒙特利尔全球生物多样性框架》</td></tr>
+<tr><td>海洋吸收人为 CO₂ / 多余热量</td><td class="num">约 30%（另有 25% 口径）/ 约 90%</td><td>绿色和平；EMODnet</td></tr>
+<tr class="hl"><td>BBNJ 协定</td><td class="num">2023-06-19 通过；2025-09-19 第 60 份批准书；<strong>2026-01-17 生效</strong></td><td>联合国条约保存通知 C.N.447.2025.TREATIES-XXI.10</td></tr>
+<tr><td>BBNJ 首届缔约方大会（COP1）</td><td class="num">2027-01-11 至 01-22，纽约联合国总部</td><td>un.org/bbnjagreement</td></tr>
+<tr><td>中国批准 BBNJ</td><td class="num">2025-10-28 全国人大常委会批准</td><td>公开资料</td></tr>
+<tr><td>ISA 深海采矿《开发规章》</td><td class="num">2026 年第 31 届会议两次推进仍未达成一致；2026-10-30 散发路线图草案；2027 年 3 月第 32 届会议前提交预谈判文本</td><td>ISA 2026-09、2026-12-08 联大发言</td></tr>
+<tr><td>呼吁暂停/预防性暂停深海采矿国家</td><td class="num">由 37 个增至 46 个（另有 40 国口径）</td><td>《世界深海活动进展报告（2026）》；Pew 2026-03</td></tr>
+<tr><td>ISA 2027—2028 预算</td><td class="num">3070 万美元（较 2025—2026 增约 16%）</td><td>ISA 第 31 届会议第二期</td></tr>
+<tr><td>"海床 2030"测绘覆盖</td><td class="num">已相当于地球陆地面积的 2/3</td><td>《世界深海活动进展报告（2026）》</td></tr>
+<tr><td>"海洋普查"新物种</td><td class="num">2025-04 至 2026-03 发现 1121 个全新海洋物种</td><td>同上，国家海洋信息中心 2026-10-20 发布</td></tr>
+<tr><td>2026 年深海油气投资</td><td class="num">超 2000 亿美元</td><td>同上</td></tr>
+<tr><td>美国单边深海采矿</td><td class="num">已有 5 家企业获合规认证</td><td>同上</td></tr>
+<tr><td>中国在"区域"勘探合同</td><td class="num">多金属结核 7.5 万 km²（2026-03 第三次延期至 2031-05-21）；多金属硫化物 1 万 km²（西南印度洋，2026 年申请 5 年延期）</td><td>中国大洋事务管理局；ISA/31/C/L.5 等</td></tr>
+</tbody>
+</table>
+
+<h3>5.2 各国专属经济区（EEZ）面积国际排名（2024 年，万 km²）</h3>
+<div class="chart">
+<div class="t">中国在国际 EEZ 数据库中的位置</div>
+<div class="s">数据源：VLIZ / Marine Regions "Maritime Boundaries Geodatabase: EEZ (200NM), version 12"（Flanders Marine Institute, 2023, DOI 10.14284/632），经 Databook 汇总为 2024 年榜单</div>
+<div class="bar-row"><span>美国</span><div class="bar-bg"><div class="bar" style="width:100%">1173.34</div></div><span class="bar-val">第 1</span></div>
+<div class="bar-row"><span>法国</span><div class="bar-bg"><div class="bar" style="width:81.2%">952.99</div></div><span class="bar-val">第 2</span></div>
+<div class="bar-row"><span>澳大利亚</span><div class="bar-bg"><div class="bar" style="width:76.6%">899.35</div></div><span class="bar-val">第 3</span></div>
+<div class="bar-row"><span>俄罗斯</span><div class="bar-bg"><div class="bar" style="width:65.9%">773.06</div></div><span class="bar-val">第 4</span></div>
+<div class="bar-row"><span>新西兰</span><div class="bar-bg"><div class="bar" style="width:57.2%">671.28</div></div><span class="bar-val">第 5</span></div>
+<div class="bar-row"><span>印度尼西亚</span><div class="bar-bg"><div class="bar" style="width:51.3%">601.92</div></div><span class="bar-val">第 6</span></div>
+<div class="bar-row"><span>日本</span><div class="bar-bg"><div class="bar c2" style="width:34.7%">406.65</div></div><span class="bar-val">第 9</span></div>
+<div class="bar-row"><span>菲律宾</span><div class="bar-bg"><div class="bar c2" style="width:16.7%">196.48</div></div><span class="bar-val">第 20</span></div>
+<div class="bar-row"><span>越南</span><div class="bar-bg"><div class="bar c2" style="width:6.4%">75.22</div></div><span class="bar-val">第 38</span></div>
+<div class="bar-row"><span><strong>中国</strong></span><div class="bar-bg"><div class="bar c3" style="width:8.2%">96.36</div></div><span class="bar-val"><strong>第 31</strong></span></div>
+</div>
+<div class="note"><strong>注意：</strong>上表是<strong>国际技术数据库的计算结果</strong>，不是中国政府的官方主张。中国官方口径为"主张管辖海域约 300 万 km²"，与国际数据库给出的中国 EEZ 约 96.36 万 km² 相差约 <strong>3.1 倍</strong>。这一差距本身就是"国内外差距"最典型、最需要辨析的数据点，详见第七节。另：日本政府自称约 447 万 km²（含争议水域），法国/美国/英国等的巨大 EEZ 主要来自海外领地与分散岛屿。</div>
+</section>
+
+<!-- ============ 6 ============ -->
+<section id="s6">
+<h2>六、相关全球前沿研究（2025—2026）</h2>
+
+<h3>6.1 国际法与全球海洋治理</h3>
+<table>
+<thead><tr><th>前沿议题</th><th>最新进展与代表性结论</th><th>与本报告主题的关联</th></tr></thead>
+<tbody>
+<tr class="hl"><td><strong>海平面上升与基线/岛屿法律地位</strong></td><td>国际法委员会（ILC）2025 年最终报告：<strong>现行国际法（含 UNCLOS）不要求国家因海平面上升持续更新基线或海区外部界限</strong>，维护既有边界有利于稳定与可预测性；国际法院（ICJ）2025-07-23 气候变化咨询意见（第 357、359、362 段）进一步确认：UNCLOS 不要求缔约国更新已依《公约》妥为确立的海图或地理坐标表，是否更新由各国自行决定，且领土完全被淹没不必然终止国家存在；太平洋岛国论坛 2021 宣言、AOSIS 宣言形成"海区永久化"的 opinio juris。学界围绕"移动说/固定说"、岛屿降格为低潮高地或岩礁（第 121 条能力条件）、习惯国际法与历史性权利路径持续争论。</td><td>直接影响南海低平珊瑚岛礁的法律地位与未来海洋权利稳定性；中国学界（武汉大学等 2026 年学位论文）已开始系统评析"仲裁裁决"将自然标准融入岛屿能力判断对海平面上升评估造成的困难</td></tr>
+<tr><td><strong>BBNJ 履约落地</strong></td><td>四大支柱：海洋遗传资源（MGR）及含数字序列信息（DSI）的惠益分享、划区管理工具（ABMT/MPA）、环境影响评价（EIA）、能力建设与海洋技术转让（CB&amp;TMT）；信息交换机制（CHM）、供资机制、缔约方大会及附属机构为制度创新焦点。2026 年研究热点：与 ISA、区域渔业管理组织（RFMO）、《生物多样性公约》的协调与管辖权博弈；"包容与公平合作的制度设计比较"（Marine Policy, 2026）、"ISA 对 BBNJ 的组织柔道术"（Geopolitics, 2026）。</td><td>中国 2025-10 批准、2026-01 生效后进入履约期；涉及深海科考、MGR 采集前通知、国内立法修订与跨部门协调</td></tr>
+<tr><td><strong>深海采矿规章与环境治理</strong></td><td>《开发规章》第三版后仍存核心漏洞：环境损害界定标准、执法主体与问责、母公司责任、公平利益分配、水下文化遗产保护、战略环境目标定位；区域环境管理计划（REMP，西北太平洋、CCZ、印度洋）与环境阈值（Environmental Threshold Values）、累积影响评估成为科学—规则接口。</td><td>中国大洋协会持有勘探合同并三次延期；需在规则形成期提升科学供给与话语权</td></tr>
+<tr><td><strong>海洋空间规划与划区管理融合</strong></td><td>研究从"边界划定"转向"深度空间治理融合"：把 MPA 作为核心模块嵌入国家海洋空间规划（MSP），解决静态保护区与动态用海的空间重叠；大型海洋生态系统（LME）尺度视角、基于标本合规采样的制度创新。</td><td>与中国"陆海统筹""海岸带与海岛综合整治""海洋生态保护红线约 15 万 km²"直接呼应</td></tr>
+</tbody>
+</table>
+
+<h3>6.2 海洋科学与技术前沿</h3>
+<ul>
+<li><strong>深渊科学与深部碳循环</strong>：2025 年在 <em>Nature</em> 报道西北太平洋/阿留申海沟 9533 m 处全球最深化能合成生态系统与甲烷储库；在 <em>Cell</em> 发布万米深渊钩虾超大基因组、环太平洋深渊鱼类"生命进化树"；在 <em>PNAS</em> 发表基性洋壳非生物成因有机质研究；"溟渊计划"一期 4 篇 <em>Cell</em> 论文并建成全球最大深渊生物数据库。团队牵头人入选 <em>Nature</em> 2025 年度十大科学人物。</li>
+<li><strong>海洋碳汇与气候响应</strong>：海洋负排放国际大科学计划、数字化深海典型生境大科学计划；海洋吸收/储碳机制、深海对气候变化的响应与反馈、蓝碳与"3030"目标的科学支撑。</li>
+<li><strong>观测与测绘基础设施</strong>："海床 2030"全球海底测绘、"海洋普查"新物种发现、全球首个商用深海居住舱完成近海测试、海底光缆为 AI 扩容加速、无人水面/水下观测平台与显微成像、高分辨率预测技术。</li>
+<li><strong>智能化与集群协同</strong>：潜器海底目标自主识别、智能路径规划、灵巧作业与载人/无人潜器（AUV/ROV）集群协同，被视为把"硬件优势"转为"科学产出优势"的关键瓶颈。</li>
+<li><strong>海洋法解释方法前沿</strong>：以《维也纳条约法公约》第 31 条为框架，从稳定性、可预测性、岛民生存需求论证 UNCLOS 第 121 条为权利创设条款而非权利丧失条款；条约解释、习惯国际法与一般国际法理论三条路径并进。</li>
+</ul>
+</section>
+
+<!-- ============ 7 ============ -->
+<section id="s7">
+<h2>七、与国外的差距：数据口径、规则话语权、科技能力</h2>
+
+<h3>7.1 最突出的差距：面积统计口径（300 万 vs 96.36 万 km²）</h3>
+<div class="chart">
+<div class="t">同一国家、两种口径，相差约 3.1 倍</div>
+<div class="s">口径差异不是"数据错误"，而是法律概念、划界状态与数据库方法论三重差异的结果</div>
+<div class="bar-row"><span>中国官方主张管辖海域</span><div class="bar-bg"><div class="bar" style="width:100%">300 万 km²</div></div><span class="bar-val">100%</span></div>
+<div class="bar-row"><span>VLIZ EEZ v12 中国 EEZ</span><div class="bar-bg"><div class="bar c3" style="width:32.1%">96.36 万</div></div><span class="bar-val">32.1%</span></div>
+<div class="bar-row"><span>中国内水+领海</span><div class="bar-bg"><div class="bar c2" style="width:12.7%">38 万</div></div><span class="bar-val">12.7%</span></div>
+</div>
+<table>
+<thead><tr><th>差异来源</th><th>中国官方口径</th><th>VLIZ / Marine Regions EEZ v12</th></tr></thead>
+<tbody>
+<tr><td>概念范围</td><td>"管辖海域"含内水、领海、毗连区、专属经济区、大陆架，并含南海断续线内的历史性权利海域</td><td>单一 EEZ（200 海里）图层；虽自述"为划定 EEZ 含内水、领海、群岛水域"，但<strong>不含历史性权利与断续线内权利</strong>，且明确说明这是对 UNCLOS 定义的偏离</td></tr>
+<tr class="hl"><td>划界方法</td><td>依《公约》有关规定和我国主张，与直接当事国谈判协商划界；领土主权不属《公约》调整范围</td><td>基线取自 DOALOS 交存的直线/正常基线 + ESRI 2014 海岸线；有条约用条约线，<strong>无条约一律用 Thiessen 多边形计算"等距中位线"</strong>，并另设 disputed boundaries 字段标注争议边界</td></tr>
+<tr><td>划界完成度</td><td>中国与多数海上邻国划界尚未完成（北部湾等已有划界协定），重叠主张待谈判协商解决</td><td>技术性"中位线推定"把未划界、重叠海域按几何中线切分，系统性压低单方数值</td></tr>
+<tr><td>岛礁法律地位</td><td>南海诸岛为中国领土，可依法拥有内水、领海、毗连区、EEZ 和大陆架；中国在南海拥有历史性权利</td><td>依 UNCLOS 第 121 条岛屿/岩礁区分，用不同海岸线图层分别生成 EEZ 与 TS/CZ，部分地物被排除出 EEZ 生成</td></tr>
+<tr><td>海外领地效应</td><td>无海外领地型 EEZ 来源</td><td>法国（法属波利尼西亚等）、美国、英国、新西兰、丹麦等靠海外领地与分散岛屿大幅抬升排名；一个几 km² 的孤立环礁可产生 40 万 km² 以上海洋空间</td></tr>
+<tr><td>排名后果</td><td>按"陆地国土 + 300 万 km² 海洋国土"的陆海统筹口径衡量</td><td>中国 EEZ 约 96.36 万 km²、全球第 31 位，落后于美、法、澳、俄、新西兰、印尼、加、英、日、巴西等</td></tr>
+</tbody>
+</table>
+<div class="warn"><strong>方法论结论：</strong>用国际 EEZ 排行榜衡量"中国海洋国土"存在双重错位——一是把"主权权利+管辖权"的 EEZ 当作"领土"比较，二是把"技术性中位线推定"当作"法律主张"。同时，中国主张未被纳入国际主流标准数据集，本身反映<strong>海洋空间基础数据与国际数据库话语权</strong>的差距：Marine Regions、Sea Around Us 等由欧美机构主导并成为国际论文与政策评估的默认底图。</div>
+
+<h3>7.2 科技与规则能力：并跑/领跑项与短板项</h3>
+<div class="grid2">
+<div class="box">
+<h4><span class="tag g">领跑 / 并跑</span></h4>
+<ul>
+<li><strong>全海深载人深潜</strong>："蛟龙"号（7000 m）、"深海勇士"号（4500 m）、"奋斗者"号（万米）形成谱系化能力；2025 年三大潜器全年完成 314 次深潜、累计 1746 次，2026 年向 2000 次迈进。</li>
+<li><strong>极地深潜</strong>：2025 年"奋斗者"与"蛟龙"依托"探索三号"在北极冰区完成中国首次双潜器协同，成为唯一能在北极密集冰区连续载人深潜的国家。</li>
+<li><strong>深渊科学原创成果</strong>：2025 年 <em>Nature</em>/<em>Cell</em>/<em>PNAS</em> 系列成果，全球最大深渊生物数据库；"全球深渊探索计划"2025 年获联合国教科文组织批准，实现从"参与者"到"主导者/引领者"转变；Global TREnD 已吸引新西兰、智利、俄罗斯、丹麦等 10 国参与。</li>
+<li><strong>重大设施</strong>："梦想"号大洋钻探船（最大钻深 11000 m）、"雪龙 2"号、冷泉生态系统研究装置、"海牛Ⅲ号"海底钻机。</li>
+<li><strong>产业与规则参与</strong>：2025 年海洋生产总值 11.02 万亿元、占 GDP 7.9%；船舶工业国际市场份额连续 16 年全球第一；已批准 BBNJ 协定、持有 ISA 多类勘探合同。</li>
+</ul>
+</div>
+<div class="box">
+<h4><span class="tag r">差距 / 短板</span></h4>
+<ul>
+<li><strong>高端海工装备</strong>：与发达国家相比仍有差距，深海勘探、大型新型船舶设计需求迫切；深海装备"体系化不够、全链条设计不足"（全国两会 2025 年委员观点）。</li>
+<li><strong>智能化与集群协同</strong>：海底目标自主识别、智能路径规划、灵巧作业（生物抓取）自动化程度低；载人/无人潜器缺乏智能协同，无法形成"集群作战"优势——这是把深潜"硬件优势"转为"重大科学发现产出优势"的瓶颈（《科技导报》2026）。</li>
+<li><strong>海底观测网起步晚</strong>：加拿大 NEPTUNE-Canada（2009，缆线 800 km）、日本 S-net（2015，5700 km）、美国 OOI（2016，近海/区域/全球三大系统）已建成长期连续实时原位观测能力，中国同类"深网观测"仍是需补的一环。</li>
+<li><strong>国际规则与学术话语权</strong>：海洋法解释、划界判例、标准数据集、国际组织议程设置长期由欧美主导；中国主张在 VLIZ 等标准底图中被"技术性"处理；需通过 BBNJ 履约、深渊国际大科学计划、海洋负排放计划、数据共享与英文成果供给持续补强。</li>
+</ul>
+</div>
+</div>
+<p class="src">补充观察：2026 年《世界深海活动进展报告（2026）》指出"深海科技迭代提速、科考调查/基础设施/资源开发/生态保护并行推进，双多边合作机遇与治理分歧交织叠加"，且"美国加紧推进单边深海采矿行动，已有 5 家企业获得合规认证"——单边行动与多边规则的张力，是当前中外在深海治理上最现实的分歧点之一。</p>
+</section>
+
+<!-- ============ 8 ============ -->
+<section id="s8">
+<h2>八、结论与资料来源</h2>
+<h3>8.1 六条核心结论</h3>
+<ol>
+<li><strong>构成</strong>：中国国土由 960 万 km² 陆地领土与约 300 万 km² 主张管辖海域组成；其中具完全主权、与领土同等法律地位的内水和领海仅 38 万 km²，其余为毗连区、专属经济区、大陆架上的主权权利与管辖权。</li>
+<li><strong>占比</strong>：管辖海域约为陆地领土的 31.25%（近 1/3）、占濒临海域 473 万 km² 的 63.4%、占全球海洋约 0.83%；内水+领海占管辖海域 12.7%、占陆地领土 4.0%；按"陆海统筹大国土"1260 万 km² 计，陆地 76.2%、海洋 23.8%。南海一域即占中国濒临海域面积约 74%。</li>
+<li><strong>岛礁</strong>：钓鱼岛及其附属岛屿（陆地约 5.69 km²，台湾岛附属岛屿）与南海诸岛四大群岛（200 多个岛礁沙滩、1983 年定名 287 座）均为中国固有领土；2024 年黄岩岛领海基线公布、2024 年《南海诸岛主权归属白皮书》进一步固化主张。</li>
+<li><strong>争端成因</strong>：根源是部分国家非法侵占中国岛礁与战后安排被单方面颠覆，叠加 UNCLOS 的 EEZ/大陆架制度造成的权利重叠、油气渔业资源重估、全球最繁忙航道的战略价值、域外军事介入与政治化、以及地区规则（COC 剩余 20%）尚未闭合。</li>
+<li><strong>全球前沿</strong>：BBNJ 于 2026-01-17 生效、COP1 定于 2027-01；ICJ 2025 咨询意见与 ILC 2025 最终报告确立"无义务因海平面上升更新基线"；深海采矿规章、REMPs/环境阈值、海洋空间规划与 MPA 融合、深渊科学与深部碳循环、海底观测与 AI 集群是主要前沿。</li>
+<li><strong>差距</strong>：最显著的是统计口径与话语权——国际数据库给中国 EEZ 约 96.36 万 km²（第 31 位），与官方 300 万 km² 相差 3.1 倍，源于概念、中位线推定、划界未竟与海外领地效应；科技上深渊深潜与深渊科学已实现领跑，但高端海工装备体系化、潜器智能集群、海底观测网、国际规则与标准数据供给仍有明显短板。</li>
+</ol>
+
+<h3>8.2 主要资料来源</h3>
+<ul class="ref">
+<li>中国政府网《中国概况》：陆地总面积约 960 万 km²、海域总面积约 473 万 km²、陆地边界约 2.2 万 km、大陆海岸线约 1.8 万 km、岛屿 7600 个。</li>
+<li>国务院《全国国土规划纲要（2016—2030年）》（国发〔2017〕3号）、自然资源部相关解读：陆地国土 960 万 km²、管辖海域约 300 万 km²。</li>
+<li>自然资源部/黑龙江测绘地理信息局《国家领土与版图》：四海域面积、内水与领海定义、1958 年领海声明、470 万/300 万 km² 口径。</li>
+<li>国务院《国家海洋事业发展规划纲要》批复（国函〔2008〕9号）、自然资源部《我国的海洋资源》：内水和领海主权海域 38 万 km²、资源本底数据。</li>
+<li>外交部《关于有关国家炒作"南海仲裁案裁决"出台十年的声明》（2026-07-12）；驻加拿大大使署名文章《南海仲裁闹剧可以休矣》（2026-08-24）；《求是》相关评论（2026-07）。</li>
+<li>《中华人民共和国政府关于黄岩岛领海基线的声明》（2024-11-10）；钓鱼岛网站（diaoyudao.org.cn）基本立场与岛礁数据；国家海洋局 2012 年钓鱼岛领海基线声明与标准名称公布。</li>
+<li>自然资源部地图技术审查中心《国家版图知识选登——南海诸岛》、三沙市政府《三沙 最远有多远》、国家地球系统科学数据中心《南海诸岛遥感图集库》、中国南海网《南海诸岛简介》。</li>
+<li>自然资源部《2025 年中国海洋经济统计公报》（2026-03-13）及解读；大连海事大学《南海航运安全与发展报告（2025 年）》。</li>
+<li>联合国 BBNJ 协定页面（un.org/bbnjagreement）、联合国新闻（2026-01）、联大第六委员会 2025-10-31 圆桌会议概念说明；ISA 第 31 届会议文件与 2026-12-08 联大发言；国家海洋信息中心《世界深海活动进展报告（2026）》。</li>
+<li>国际法委员会 2025 年海平面上升最终报告；ICJ 2025-07-23 气候变化咨询意见；联合国海洋能力建设文件、Lund University / 武汉大学 2026 年相关学位论文与期刊成果。</li>
+<li>Flanders Marine Institute (VLIZ), <em>Maritime Boundaries Geodatabase: EEZ (200NM), version 12</em>, 2023, DOI 10.14284/632；marineregions.org 方法论页与 Chinese EEZ (MRGID 8486)；Databook EEZ 排名（2024）。</li>
+<li>中国科学院、科技日报、科技导报关于"奋斗者"号、"溟渊计划"、全球深渊深潜探索计划、深潜作业统计与装备短板的报道（2025—2026）。</li>
+</ul>
+<div class="note">所有百分比均由上述公开面积数据计算得出并四舍五入；不同官方文件存在 470 万/473 万、6500 多个/7372 个/7600 个岛屿等细微口径差别，正文已就近标注，使用时请注明来源与年份。本报告为研究性整理，不作为法律文件或划界依据。</div>
+</section>
+
+<footer>中国领土领海构成、占比与海洋权益争端分析报告 · 生成于 2026-12-20 · 数据截至 2026 年 12 月</footer>
+</div>
+</body>
+</html>
