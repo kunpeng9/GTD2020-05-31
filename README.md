@@ -31,6 +31,7 @@ https://app.liner.com/login?referralKey=nId2Hoz9-Fm9Cd3_&utm_campaign=rac-13-ref
 https://docs.github.com/cn/
 [Search · anki](https://github.com/search?q=anki) 【也超级猛，7k储存库】
 
+---
 03=等待事项=0=2020/10/15
  备份地址在 https://gitee.com/kunpeng9/GTD2020-05-31 【担心将来万一美国发动制裁很可能用不了github，备份github上此项目到gitee。遗憾的是问题lssues无法备份】
  [希望增加对gitee的支持 · Issue #635 · webclipper/web-clipper](https://github.com/webclipper/web-clipper/issues/635)
@@ -224,8 +225,10 @@ git fetch origin --prune
 
 [Awesome-Windows/Awesome: 🎉 An awesome & curated list of best applications and tools for Windows.](https://github.com/Awesome-Windows/Awesome)
 
+---
 06=归档资料=0=2020/10/15
 
+---
 07=历史=每日收集箱=0=2020/10/15
 2023年03月25日20时02分=更新翻译书目录，之前不应该记录到知乎，没想到知乎居然这么麻烦！电脑发热太严重了、时不时就蓝屏
 用quicker动作复制文件名，卡的等了好半天，结果被删好几次，点击提交文章之后整个消失，没有自动保存的草稿
@@ -242,7 +245,7 @@ git fetch origin --prune
 
 【本项目(～￣(OO)￣)ブ是对吕立青博客内容的拙劣模仿；感谢他的启发【很早就有量化阅读还有系统化监控的想法，但是我一直不知道怎么实现它，也没有一个哪怕是大致上的,粗略的想法】
 
-
+---
 07=历史=资料=0=2020/10/15
 知乎违禁刷新后自动消失=26年10月1日的记录。知乎违禁刷新后自动消失，少数情况下有草稿箱，多数情况下直接消失，让我措手不及，有好些次没有保存数据备份的。【目前有五六百的存货文章没有备份，怎么处理？
 之前的知识管理软件浮墨存的数据太多不堪重负很卡，将一部分数据存到知乎，
@@ -261,7 +264,6 @@ git fetch origin --prune
 
 【注意，项目下的read.me文件不能改成其他的名字，否则编辑完了之后，项目下面会出现提示叫你创建，自动提示】【GTD2020-05-31创建将github的项目链接等放入滴答清单进行管理或者印象笔记等，实践证明都不可行，不好用，完全被搁置了】
 
----
 [listen1 (Listen 1)](https://github.com/listen1)【被封了* 集合的体验糟糕，没咋用了】
-
+---
 08=共享繁华=0=2020/10/15
