@@ -1,4 +1,6 @@
 之前有一些混在一团，搞得我胡乱删除了，应该将后缀文件格式改为html。【将github的项目链接等放入滴答清单进行管理或者印象笔记等，实践证明都不可行，不好用，完全被搁置了】
+发现开源的 Markdown 格式渲染优化了，以前空行搞不清楚，没空行渲染后搞得混在一团，还没有很习惯使用 Markdown 格式，有的空行又按多了，手机电脑屏幕不够大空白太多不便于阅读
+空行附近加分割线后变成加粗，现在编辑状态也会有显示，
 
 我先看一下你的 issues 页面内容。
 再抽样看一下早期的 issues 主题分布，同时查一下全球前沿的变更记录/文档管理实践作参考。
@@ -63,7 +65,7 @@
 两点提醒：脚本按关键词规则自动分类，会有边界误判（比如 #1731 标题是讯飞星火但正文是养老金分析，会被归到 02-AI），跑完后建议抽查一下 `04-社会观察` 和 `02-AI大模型` 的交叉条目；另外 GitHub API 对未登录请求有限流（每小时 60 次），1700+ 条约需 18 次请求没问题，但如果你在 Actions 里跑会自动带上 token，更稳。
 
 运行时间长了之后，任务管理框架就失效了，因为很多没有打标签或者进行分类。
-
+---
 # GitHub_GTD管理系统README.md 
 
 01=收集箱=0=2020/10/15
@@ -73,6 +75,7 @@
 
 之前好些次使用国外论坛平台网站或者什么其他，突然掉线，翻墙突然失效或者掉速，搞得我写一大堆字，实际上根本没有提交保存好或一直转圈状态连不上，可能也和没有草稿箱功能有关系，搞得我丢了很多数据，我写了老半天，累死了，才写那么多字白给了。
 
+---
 02=下一步行动=0=2020/10/15
 莱纳liner学术研究人工智能=https://app.liner.com/login?referralKey=nId2Hoz9-Fm9Cd3_&utm_campaign=rac-13-referral-invite&utm_medium=referral&utm_source=product
 分享 Liner，赚取高达 1000 积分 https://app.liner.com/login?referralKey=nId2Hoz9-Fm9Cd3_&utm_campaign=rac-13-referral-invite&utm_medium=referral&utm_source=product
@@ -93,9 +96,6 @@ https://app.liner.com/login?referralKey=nId2Hoz9-Fm9Cd3_&utm_campaign=rac-13-ref
 https://docs.github.com/cn/
 [Search · anki](https://github.com/search?q=anki) 【也超级猛，7k储存库】
 
-
-
-
 03=等待事项=0=2020/10/15
  备份地址在 https://gitee.com/kunpeng9/GTD2020-05-31 【担心将来万一美国发动制裁很可能用不了github，备份github上此项目到gitee。遗憾的是问题lssues无法备份】
  [希望增加对gitee的支持 · Issue #635 · webclipper/web-clipper](https://github.com/webclipper/web-clipper/issues/635)
@@ -106,11 +106,11 @@ https://docs.github.com/cn/
 
 出与统计+控制数量的需要，github上本项目还是不要打>2个标签了，打的多了，那就和没打标签差不多；要强化、增强执行力【2023年07月30日更新=不知道为什么在github输入光标老是乱跑、搞的老是打错字】
 
-
 [tianruoyouxin (tianruo) / Repositories](https://github.com/tianruoyouxin?tab=repositories)   【好像很久没有在github写代码了】
 
 为学生提供 dipakkr/a-to-z 资源 [dipakkr/A-to-Z-Resources-for-Students: ✅ Curated list of resources for college students](https://github.com/dipakkr/A-to-Z-Resources-for-Students)
 
+---
 04=执行项目工作台=0=2020/10/15
 gitee老是莫名其妙突然被拦截，用不了，403代码。
 125个科学问题和四大基本力，暗物质暗能量怎么管理分支，人工智能大模型，有一些查到的内容是错的，有些是对的，要校正的。
@@ -128,10 +128,7 @@ git fetch origin
 git branch -u origin/<BRANCH>
 git remote set-head origin -a
  
- 
  <BRANCH>  是占位符，需要替换成新分支名称，例如  online-release 
- 
- 
  
 逐条命令解析
  
@@ -167,8 +164,6 @@ git remote set-head origin -a
 - 作用：远程仓库如果修改了默认主分支（比如原来默认deploy，现在改成新分支），这条命令更新本地记录的远端默认分支
 - 解决： git clone 、 git status  显示默认分支信息不一致问题
  
- 
- 
 整套命令完整执行流程总结（使用示例）
  
 假设远程把  deploy  改名为  prod-deploy 
@@ -185,7 +180,6 @@ git branch -u origin/prod-deploy
 #4 更新远端默认分支指针
 git remote set-head origin -a
  
- 
 关键重要提醒
  
 1. 仅修复本地分支名称 & 追踪关系，不会修改远程仓库
@@ -205,12 +199,14 @@ git fetch origin --prune
  
 如果你需要，我可以整理一份【远程分支重命名完整操作清单（远程改名命令 + 全体成员本地同步步骤）】markdown版本。
 
+---
 [【直播回放】用TheBrain或Roam Research进行诗词关联+其他漫谈_哔哩哔哩 (゜-゜)つロ 干杯~-bilibili](https://www.bilibili.com/video/BV1uT4y1L7mf)【之前就知道吕了，反复看这个视频的时候顺便去搜了一下，还有去github看了一下】
 
 【实践起来成本太高，本人机械电子工程的，非计算机专业；博客的内容实践起来有技术门槛，目前用不上，搞一个项目初步模仿一下】
 
 [argenos/zotero-mdnotes: A Zotero plugin to export item metadata and notes as markdown files](https://github.com/argenos/zotero-mdnotes)
 
+---
 05=将来可能=1=2020/10/15
 [pluwen/china-domain-allowlist: 常用中国网站白名单，纯列表，用于 SwitchyOmega，控制不走代理的网站。](https://github.com/pluwen/china-domain-allowlist)
 [Search · 996](https://github.com/search?q=996) 
@@ -262,6 +258,7 @@ git fetch origin --prune
 
 【注意，项目下的read.me文件不能改成其他的名字，否则编辑完了之后，项目下面会出现提示叫你创建，自动提示】【GTD2020-05-31创建将github的项目链接等放入滴答清单进行管理或者印象笔记等，实践证明都不可行，不好用，完全被搁置了】
 
+---
 [listen1 (Listen 1)](https://github.com/listen1)【被封了* 集合的体验糟糕，没咋用了】
 
 08=共享繁华=0=2020/10/15
