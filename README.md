@@ -74,6 +74,12 @@
 之前好些次使用国外论坛平台网站或者什么其他，突然掉线，翻墙突然失效或者掉速，搞得我写一大堆字，实际上根本没有提交保存好或一直转圈状态连不上，可能也和没有草稿箱功能有关系，搞得我丢了很多数据，我写了老半天，累死了，才写那么多字白给了。
 
 02=下一步行动=0=2020/10/15
+莱纳liner学术研究人工智能=https://app.liner.com/login?referralKey=nId2Hoz9-Fm9Cd3_&utm_campaign=rac-13-referral-invite&utm_medium=referral&utm_source=product
+分享 Liner，赚取高达 1000 积分 https://app.liner.com/login?referralKey=nId2Hoz9-Fm9Cd3_&utm_campaign=rac-13-referral-invite&utm_medium=referral&utm_source=product
+已邀请一人，每人最多邀请10人，
+之前沙洲前沿科学微信群分享这个被群主踢出群了，发微信消息联系群主也没任何回复，
+利用社会闲置资源算力搞科学问题验证=回报太少了点，
+
 全球研发投入2500强+1500家独角兽🦄合计4000家具体应该怎么安排
 还有很多不在榜单的怎么搞
 
