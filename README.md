@@ -36,36 +36,6 @@
 └── .github/workflows/ ← 自动同步
 ```
 
-依据是全球通用的四条实践：**Keep a Changelog**（更新记录按 Added/Changed/Fixed 分类倒序）；**Conventional Commits**（提交信息带 `docs:`/`feat:` 前缀，机器可解析）；**docs as code**（知识就是 md，可搜索可 diff 可回滚）；编号目录借自 Johnny Decimal 思想，保证排序稳定、肌肉记忆可循。Keep a Changelog 的核心结构是 `[Unreleased]` 段加 `Added/Changed/Deprecated/Removed/Fixed/Security` 六类，各自动化工具产出的章节互相兼容。
-
-## 三、消灭"多点好几次"：三级方案，任选
-
-**方案 A（最省事，推荐）：连提交都自动化。** 用 GitHub Actions 每周日自动把所有 issues 导出成分类 md、重新生成 INDEX.md、自动 commit 推送。之后你继续像现在一样在 issues 里随手记（保持零摩擦），代码部分永远自动保持最新。这和语雀等平台的"定时自动导出 + Git 管理"是同一套模式。
-
-**方案 B（想养成在 md 里记的习惯）：网页直接编辑。** 打开 `docs/journal/2026-09.md` → 点铅笔 → 粘贴 → 点"Commit changes"，两次点击，和发 issue 几乎同摩擦。随手记进 journal，月底把有价值的条目搬进 01–06 分类。
-
-**方案 C（更新记录自动生成）：** 提交信息写成 `docs(ai): 记录豆包工作模式速度测试` 这种 Conventional Commits 格式，然后用 git-cliff 一条命令从 git 历史生成 CHANGELOG——`git cliff -o CHANGELOG.md`。git-cliff 支持正则自定义解析器，模板可用配置文件定制，适合大仓库。这样"填更改记录"这个动作就从你的流程里彻底消失——这是业界自动化的标准路径：先统一提交规范，再引入 changelog 生成，最后接入 CI。
-
-## 四、已生成的交付文件
-
-我把上面所有东西做成了可直接使用的文件：
-
-| 文件 | 用途 |
-| --- | --- |
-| `目录结构方案.md` | 完整结构说明 + INDEX/CHANGELOG 模板 + 痛点对照表 |
-| `export_issues.py` | 一键导出全部 1739 条 issues → 按 6 主题 × 月份分类的 md + 自动生成 INDEX.md（公开仓库免 token 直接跑） |
-| `.github/workflows/sync-docs.yml` | 每周自动同步的 Actions 工作流（也可手动点运行） |
-| `cliff.toml` | git-cliff 配置（选了方案 C 才需要） |
-
-使用步骤：
-1. 把四个文件放进仓库（workflow 放到 `.github/workflows/`）；
-2. 本地跑一次 `python export_issues.py`，全部历史 issues 就归档成带目录的 md；
-3. 提交推送，以后每周自动同步，或随时在 Actions 页手动触发。
-
-两点提醒：脚本按关键词规则自动分类，会有边界误判（比如 #1731 标题是讯飞星火但正文是养老金分析，会被归到 02-AI），跑完后建议抽查一下 `04-社会观察` 和 `02-AI大模型` 的交叉条目；另外 GitHub API 对未登录请求有限流（每小时 60 次），1700+ 条约需 18 次请求没问题，但如果你在 Actions 里跑会自动带上 token，更稳。
-
-运行时间长了之后，任务管理框架就失效了，因为很多没有打标签或者进行分类。
----
 # GitHub_GTD管理系统README.md 
 
 01=收集箱=0=2020/10/15
@@ -77,6 +47,9 @@
 
 ---
 02=下一步行动=0=2020/10/15
+
+运行时间长了之后，任务管理框架就失效了，因为很多没有打标签或者进行分类。
+
 莱纳liner学术研究人工智能=https://app.liner.com/login?referralKey=nId2Hoz9-Fm9Cd3_&utm_campaign=rac-13-referral-invite&utm_medium=referral&utm_source=product
 分享 Liner，赚取高达 1000 积分 https://app.liner.com/login?referralKey=nId2Hoz9-Fm9Cd3_&utm_campaign=rac-13-referral-invite&utm_medium=referral&utm_source=product
 已邀请一人，每人最多邀请10人，
@@ -200,6 +173,36 @@ git fetch origin --prune
 如果你需要，我可以整理一份【远程分支重命名完整操作清单（远程改名命令 + 全体成员本地同步步骤）】markdown版本。
 
 ---
+依据是全球通用的四条实践：**Keep a Changelog**（更新记录按 Added/Changed/Fixed 分类倒序）；**Conventional Commits**（提交信息带 `docs:`/`feat:` 前缀，机器可解析）；**docs as code**（知识就是 md，可搜索可 diff 可回滚）；编号目录借自 Johnny Decimal 思想，保证排序稳定、肌肉记忆可循。Keep a Changelog 的核心结构是 `[Unreleased]` 段加 `Added/Changed/Deprecated/Removed/Fixed/Security` 六类，各自动化工具产出的章节互相兼容。
+
+## 三、消灭"多点好几次"：三级方案，任选
+
+**方案 A（最省事，推荐）：连提交都自动化。** 用 GitHub Actions 每周日自动把所有 issues 导出成分类 md、重新生成 INDEX.md、自动 commit 推送。之后你继续像现在一样在 issues 里随手记（保持零摩擦），代码部分永远自动保持最新。这和语雀等平台的"定时自动导出 + Git 管理"是同一套模式。
+
+**方案 B（想养成在 md 里记的习惯）：网页直接编辑。** 打开 `docs/journal/2026-09.md` → 点铅笔 → 粘贴 → 点"Commit changes"，两次点击，和发 issue 几乎同摩擦。随手记进 journal，月底把有价值的条目搬进 01–06 分类。
+
+**方案 C（更新记录自动生成）：** 提交信息写成 `docs(ai): 记录豆包工作模式速度测试` 这种 Conventional Commits 格式，然后用 git-cliff 一条命令从 git 历史生成 CHANGELOG——`git cliff -o CHANGELOG.md`。git-cliff 支持正则自定义解析器，模板可用配置文件定制，适合大仓库。这样"填更改记录"这个动作就从你的流程里彻底消失——这是业界自动化的标准路径：先统一提交规范，再引入 changelog 生成，最后接入 CI。
+
+## 四、已生成的交付文件
+
+我把上面所有东西做成了可直接使用的文件：
+
+| 文件 | 用途 |
+| --- | --- |
+| `目录结构方案.md` | 完整结构说明 + INDEX/CHANGELOG 模板 + 痛点对照表 |
+| `export_issues.py` | 一键导出全部 1739 条 issues → 按 6 主题 × 月份分类的 md + 自动生成 INDEX.md（公开仓库免 token 直接跑） |
+| `.github/workflows/sync-docs.yml` | 每周自动同步的 Actions 工作流（也可手动点运行） |
+| `cliff.toml` | git-cliff 配置（选了方案 C 才需要） |
+
+使用步骤：
+1. 把四个文件放进仓库（workflow 放到 `.github/workflows/`）；
+2. 本地跑一次 `python export_issues.py`，全部历史 issues 就归档成带目录的 md；
+3. 提交推送，以后每周自动同步，或随时在 Actions 页手动触发。
+
+两点提醒：脚本按关键词规则自动分类，会有边界误判（比如 #1731 标题是讯飞星火但正文是养老金分析，会被归到 02-AI），跑完后建议抽查一下 `04-社会观察` 和 `02-AI大模型` 的交叉条目；另外 GitHub API 对未登录请求有限流（每小时 60 次），1700+ 条约需 18 次请求没问题，但如果你在 Actions 里跑会自动带上 token，更稳。
+
+---
+
 [【直播回放】用TheBrain或Roam Research进行诗词关联+其他漫谈_哔哩哔哩 (゜-゜)つロ 干杯~-bilibili](https://www.bilibili.com/video/BV1uT4y1L7mf)【之前就知道吕了，反复看这个视频的时候顺便去搜了一下，还有去github看了一下】
 
 【实践起来成本太高，本人机械电子工程的，非计算机专业；博客的内容实践起来有技术门槛，目前用不上，搞一个项目初步模仿一下】
