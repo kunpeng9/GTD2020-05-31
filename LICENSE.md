@@ -64,8 +64,6 @@ GNU Affero 通用公共许可证第 3 版或（由您选择）任何更新版本
 下面是你需要的 LICENSE 文件完整内容。你只需将末尾附录中的 [yyyy] 和 [name of copyright owner] 替换为你的年份和权利人名称，并去掉方括号。
 
 ---
-
-```text
 Apache License
 Version 2.0, January 2004
 http://www.apache.org/licenses/
