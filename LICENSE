@@ -1,3 +1,36 @@
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+
+# 强相互作用（Strong Interaction）— GNU GPL v3
+
+Copyright (C) 2027 [你的名字/机构名]
+
+**This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.**
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+## 适用范围
+- 本目录（`强相互作用/`）下全部源文件与衍生文件。
+- 许可性格：强传染（copyleft）——凡链接、修改、再分发本代码的作品，
+  整体必须以兼容的 GPL 协议开放。禁闭不可解除，正如夸克不可单独取出。
+
+## 落地要求
+1. 将官方全文保存为：`LICENSES/GPL-3.0-or-later.txt`
+   （来源：https://www.gnu.org/licenses/gpl-3.0.txt ）
+2. 若不允许未来版本自动升级：删除上文 "or (at your option) any later version"，
+   并将 SPDX 改为 `GPL-3.0-only`。
+
+
+---
+之前不了解相关协议，再改一次，
 MIT License
 
 Copyright (c) 2026 kunpeng9_2019年2月18日
