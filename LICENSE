@@ -1,24 +1,29 @@
-This is free and unencumbered software released into the public domain.
+<!-- SPDX-License-Identifier: MPL-2.0 -->
 
-Anyone is free to copy, modify, publish, use, compile, sell, or
-distribute this software, either in source code form or as a compiled
-binary, for any purpose, commercial or non-commercial, and by any
-means.
+# 弱相互作用（Weak Interaction）— Mozilla Public License 2.0
 
-In jurisdictions that recognize copyright laws, the author or authors
-of this software dedicate any and all copyright interest in the
-software to the public domain. We make this dedication for the benefit
-of the public at large and to the detriment of our heirs and
-successors. We intend this dedication to be an overt act of
-relinquishment in perpetuity of all present and future rights to this
-software under copyright law.
+Copyright (C) 2027 kunpeng9/太古宙前沿科学研究和科技研发和科幻小说📖概念和猜想极限推演
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE.
+This Source Code Form is subject to the terms of the Mozilla Public
+License, v. 2.0. If a copy of the MPL was not distributed with this
+file, You can obtain one at https://mozilla.org/MPL/2.0/.
 
-For more information, please refer to <https://unlicense.org>
+---
+
+【中文译文 · 仅供参考，法律效力以英文原文为准】
+
+本源代码表单（Source Code Form）受 Mozilla 公共许可证
+第 2.0 版条款约束。若本文件未随附 MPL 副本，
+您可从 <https://mozilla.org/MPL/2.0/> 获取。
+
+## 适用范围
+- 本目录（`弱相互作用/`）下全部源文件。
+- 许可性格：文件级弱传染——只约束“被修改的那个文件”，
+  该文件必须保持 MPL 开放；新文件可与闭源代码自由组合。
+  短程、只作用于“接触到的那个文件”，正如弱力只作用于手性粒子。
+
+## 落地要求
+1. 本目录每个源文件顶部都必须放置上面那段 MPL notice
+   （这是协议的强制要求，不是可选项）。
+2. 官方全文（含 Exhibit A）保存为：`LICENSES/MPL-2.0.txt`
+   （来源：https://mozilla.org/MPL/2.0/ ）
